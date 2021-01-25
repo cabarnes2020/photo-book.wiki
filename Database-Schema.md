@@ -25,6 +25,7 @@ A database schema for PostgresQL using Sequelize ORM
 |`userId`       |integer      |references(User.id)       |
 |`photoId`      |integer      |references(Photographer.id)|
 |`revContent`   |text         |not null                  |
+|`rating`       |integer      |not null                  |
 
 ### Booking
 |**Column name**|**data type**|**details**               |
@@ -35,3 +36,12 @@ A database schema for PostgresQL using Sequelize ORM
 |`price`        |decimal      |not null                  |
 |`bookingDate`  |dateTime     |not null                  |
 |`timeOfShoot`  |string       |not null                  |
+
+### Image
+|**Column name**|**data type**|**details**               |
+|---------------|-------------|--------------------------|
+|`id`           | integer     |not null, primary key     |
+|`imageUrl`     |string       |not null.                 |
+|`photoId`      |integer      |not null.                 |
+
+
