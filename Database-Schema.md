@@ -15,7 +15,8 @@ A database schema for PostgresQL using Sequelize ORM
 |`name`         |string       |not null                  |
 |`address1`     |string       |not null                  |
 |`address2`     |string       |null                      |                          
-|`photoType`    |string       |not null                  |     
+|`photoType`    |string       |not null                  |   
+|`gallery`      |array        |not null                  |  
 
 ### Reviews
 |**Column name**|**data type**|**details**               |
