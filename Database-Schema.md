@@ -40,7 +40,7 @@ A database schema for PostgresQL using Sequelize ORM
 |**Column name**|**data type**|**details**               |
 |---------------|-------------|--------------------------|
 |`id`           | integer     |not null, primary key     |
-|`imageUrl`     |string       |not null.                 |
-|`photoId`      |integer      |not null.                 |
+|`imageUrl`     |string       |not null                  |
+|`photoId`      |integer      |references(Photographer.id)|
 
 
